@@ -14,7 +14,7 @@ export function PublicFooter() {
             Sign in
           </Link>
         </nav>
-        <p>© {new Date().getFullYear()} Kerolous Hany. MIT licensed.</p>
+        <p>© 2026 Kerolous Hany. MIT licensed.</p>
       </div>
     </footer>
   );
